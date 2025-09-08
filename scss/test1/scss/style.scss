@@ -1,0 +1,42 @@
+@import './mixin';
+@import './reset';
+
+header {
+    height: 100px;
+    background: #000;
+}
+main{
+    width: 800px;
+    margin: 10px auto;
+    .box1{
+        height: 200px;
+        background: #fff;
+        margin-bottom: 10px;
+    }
+    .box2{
+        @include box-area;
+        div {
+            @include fl-parts3;
+            background: #fff;
+            &last-child{margin-right: 0;}
+        }
+    }
+    .box3{
+        @include box-area;
+        div{
+            @include fl-parts5;
+            background: #fff;
+            &last-child{margin-right: 0;}
+        }
+    }
+    .box4{
+        background: #fff;
+        padding: 10px;
+        overflow: hidden;
+        div{
+            @include fl-parts2;
+            background: #000;
+            &last-child{margin-right: 0;}
+        }
+    }
+}

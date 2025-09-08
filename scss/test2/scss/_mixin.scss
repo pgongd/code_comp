@@ -1,0 +1,9 @@
+@mixin box {
+    height: 100px;
+    background: #fff;
+}
+@mixin fl-parts2 {
+    float: left;
+    width: calc(50% - 5px);
+}
+

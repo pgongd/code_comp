@@ -1,0 +1,54 @@
+@import './mixin';
+@import './reset';
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 150px;
+    height: 100%;
+    background: #000;
+    color: #fff;
+}
+
+main{
+    &>div{
+        margin-bottom: 10px;
+    }
+    .box1{
+        @include box;
+    }
+    .box2 {
+        overflow: hidden;
+        div {
+            @include fl-parts2;
+            @include box;
+            &:last-child{float: right;}
+        }
+    }
+    .box3{
+        @include box;
+    }
+    .box4{
+        @include box;
+    }
+    .box5{
+        overflow: hidden;
+        div{
+            @include fl-parts2;
+            @include box;
+            width: calc(80% - 5px);
+            &:last-child{float: right; width: calc(20% - 5px);}
+        }
+    }
+    .box6{
+        overflow: hidden;
+        div{
+            @include fl-parts2;
+            @include box;
+            width: calc(80% - 5px);
+            &:last-child{float: right; width: calc(20% - 5px);}
+        }
+    }
+
+}

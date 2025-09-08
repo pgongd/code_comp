@@ -1,0 +1,43 @@
+@mixin position-center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+@mixin position-top {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+@mixin position-left {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+@mixin position-tl {
+    position: absolute;
+    top: 0;
+    left: 0
+}
+@mixin position-rl {
+    position: absolute;
+    top: 0;
+    right: 0
+}
+
+@mixin ablock {
+    display: flex;
+    height: 100%;
+}
+
+
+
+@mixin box {
+    height: 100px;
+    background: #fff;
+}
+@mixin fl-parts2 {
+    float: left;
+    width: calc(50% - 5px);
+}
+

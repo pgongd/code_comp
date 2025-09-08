@@ -1,0 +1,123 @@
+@import './mixin';
+@import './reset';
+
+header{
+    height: 100px;
+    background: #000;
+}
+
+main{
+    .inner{
+        width: 800px;
+        margin: 0 auto;
+        .sc-box1{
+            margin: 10px 0;
+            overflow: hidden;
+            & > div{
+                @include fl-parts2;
+                height: 200px;
+                background: #f00;
+            }
+            .slide{
+                position: relative;
+                float: right;
+                .btn{
+                    @include position-top;
+                    width: 50px;
+                    height: 50px;
+                    background: #00f;
+                    &.prev{left: 10px;}
+                    &.next{right: 10px;}
+                }
+            }
+        }
+        .sc-box3{
+            margin: 10px 0;
+            padding: 10px;
+            background: #000;
+            ul{
+                padding: 10px;
+                background: #fff;
+                overflow: hidden;
+                li{
+                    float: left;
+                    height: 100px;
+                    background: #f00;
+                    &:last-child {
+                        float: right;
+                    }
+                }
+                &.list1{
+                    li{
+                        width: calc(80% - 5px);
+                        &:last-child{
+                            width: calc(20% - 5px);
+                        }
+                    }
+                }
+                &.list2{
+                    li{
+                        width: calc(80% - 5px);
+                        &:last-child{
+                            width: calc(20% - 5px);
+                        }
+                    }
+                }
+            }
+        }
+        .sc-box4 {
+            background: #ccc;
+            padding: 10px;
+            overflow: hidden;
+            margin-bottom: 10px;
+            .title{
+                float: left;
+                line-height: 50px;
+            }
+            .navi{float: right;}
+            .navi a{
+                float: left;
+                width: 50px;
+                height: 50px;
+                border: 1px solid #000;
+                &:last-child{
+                    margin-left: -1px;
+                }
+            }
+        }
+        .sc-box5 ul {
+            overflow: hidden;
+            li{
+                float: left;
+                width: calc((100% - 30px) / 4);
+                margin-bottom: 10px;
+                margin-right: 10px;
+                padding: 10px;
+                background: #f00;
+                box-sizing: border-box;
+                a{
+                    display: block;
+                }
+                &:nth-child(4n){margin-right: 0;}
+                img {
+                    width: 100%;
+                }
+                strong{
+                    display: block;
+                    padding: 10px;
+                    margin: 10px 0;
+                    background: #fff;
+                }
+                p{
+                    padding: 10px;
+                    background: #fff;
+                }
+            }
+        }
+        
+    }
+    .sc-box2{
+        height: 100px;
+        background: #000;
+    }
+}

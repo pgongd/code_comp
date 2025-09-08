@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>아이콘 애니메이션</title>
+    <style>
+        @keyframes tilt {
+            0%, 100% { transform: rotate(-10deg); }
+            50% { transform: rotate(10deg); }
+        }
+
+        .icon {
+            width: 100px;
+            height: 100px;
+            display: block;
+            margin: 50px auto;
+            animation: tilt 1s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body>
+
+    <img src="https://cdn-icons-png.freepik.com/256/2511/2511816.png" alt="아이콘" class="icon">
+
+</body>
+</html>

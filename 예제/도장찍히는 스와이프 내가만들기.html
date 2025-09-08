@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title>Swiper demo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1" />
+  <!-- Link Swiper's CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- Demo styles -->
+  <style>
+    html,
+    body {
+      position: relative;
+      height: 100%;
+    }
+
+    body {
+      background: #eee;
+      font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      color: #000;
+      margin: 0;
+      padding: 0;
+    }
+
+    .swiper {
+      width: 100%;
+      height: 100%;
+    }
+
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 200px;
+      width: 200px;
+    }
+
+    .swiper-slide-active{
+      height: 300px;
+      width: 300px;
+    }
+    .swiper-wrapper{
+      align-items: center;
+    }
+
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .ink-mark {
+      position: absolute;
+      width: 50px;
+      height: 50px;
+      background: rgba(255, 0, 0, 0.6);
+      border-radius: 50%;
+      opacity: 0;
+      transform: scale(0.5);
+      /* transition: opacity 0.2s ease-in, transform 0.2s ease-in; */
+      transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+      bottom: -25px;
+      right: -25px;
+      line-height: 50px;
+      text-align: center;
+    }
+
+    .swiper-slide-active .ink-mark {
+      /* transition: opacity 0.1s ease-in, transform 0.1s ease-in; */
+      opacity: 1;
+      transform: scale(1);
+      transition-delay: 0.3s; /* 도장 표시가 0.3초 후에 나타남 */
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Swiper -->
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">Slide 1<div class="ink-mark" id="inkMark">확인</div></div>
+      <div class="swiper-slide">Slide 2<div class="ink-mark" id="inkMark">확인2</div></div>
+      <div class="swiper-slide">Slide 3<div class="ink-mark" id="inkMark">확인4</div></div>
+      <div class="swiper-slide">Slide 4<div class="ink-mark" id="inkMark">확인5</div></div>
+      <div class="swiper-slide">Slide 5<div class="ink-mark" id="inkMark">확인6</div></div>
+    </div>
+    <div class="swiper-pagination"></div>
+  </div>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Initialize Swiper -->
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      slidesPerView: 3,
+      centeredSlides: true,
+      spaceBetween: 30,
+      grabCursor: true,
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+      autoplay: { delay: 2000, disableOnInteraction: false },
+    });
+  </script>
+</body>
+
+</html>

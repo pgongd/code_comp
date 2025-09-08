@@ -1,0 +1,110 @@
+@import './mixin';
+@import './reset';
+
+header{
+    .logo-area {
+        position: relative;
+        overflow: hidden;
+        height: 100px;
+        background: #ccc;
+        .logo{
+            @include position-center;
+            width: 100px;
+            height: 50px;
+            background: #f00;
+            .a{
+                @include ablock;
+            }
+        }
+        .sns{float: left;}
+        .login{float: right;
+        }
+    }
+    .gnb-area{
+        background: #999;
+        text-align: center;
+        ul{
+            overflow: hidden;
+            background: #f00;
+            display: inline-block;
+            li{
+                float: left;
+                line-height: 50px;
+                padding: 0 10px;
+            }
+        }
+    }
+}
+
+main {
+    width: 800px;
+    margin: 10px auto;
+    .sc-box1 {
+        padding: 10px;
+        background:#ccc;
+        margin-bottom: 10px;
+        .top{
+            height: 100px;
+            background: #fff;
+            margin-bottom: 10px;
+        }
+        .bottom{
+            padding: 10px;
+            background: #fff;
+            overflow: hidden;
+            .left{
+                float: left;
+                width: calc(100% - 160px);
+                li{
+                    float: left;
+                    width: calc((100% - 20px) /3);
+                    background: #f00;
+                    height: 100px;
+                    margin-right: 10px;
+                    &:nth-child(3n){
+                        margin-right: 0;
+                    }
+                    &:nth-child(n+4){
+                        margin-top: 10px;
+                    }
+                }
+            }
+            .right{
+                float: right;
+                width: 150px;
+                background: #f00;
+                height: 210px;
+            }
+        }
+    }
+
+    .sc-box2{
+        padding: 10px;
+        background: #ccc;
+        ul{
+            li{
+                &+li{margin-top: 10px;}
+                a{
+                    display: block;
+                    overflow: hidden;
+                }
+                img{
+                    width: 100px;
+                    height: 100px;
+                    float: left;
+                    margin-right: 10px;
+                }
+                p{
+                    background: #fff;
+                    height: 100px;
+                    overflow: hidden;
+                }
+            }
+        }
+    }
+}
+
+footer{
+    height: 200px;
+    background: #000;
+}
